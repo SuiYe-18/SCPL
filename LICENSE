@@ -1,0 +1,394 @@
+SCPL - Shared Copyleft Public License
+Version 1.0
+
+Copyright (c) 2026 SuiYe_TR.
+
+Everyone is permitted to copy and distribute verbatim copies of this
+license document, but changing it is not allowed. Including the
+Application Notice described in the Appendix in a work is an application
+of this License, not a change to this document.
+
+This license document is not itself licensed under SCPL.
+
+========================================================================
+
+1. DEFINITIONS
+
+1.1 "License" means this Shared Copyleft Public License, version 1.0.
+
+1.2 "Licensor" means the copyright holder that has applied this License
+to a work by including the Application Notice described in the Appendix.
+
+1.3 "Software" means the work to which this License has been applied,
+including its source code, documentation, configuration schema, and
+resource files.
+
+1.4 "You" means any individual or legal entity exercising rights under
+this License.
+
+1.5 "Source Code" means the preferred form of the Software for making
+modifications to it, including all modules it contains, plus any
+associated interface definition files, scripts used to control
+compilation and installation, and documentation needed to understand
+and modify the Software.
+
+1.6 "Derivative Work" means any work that incorporates, modifies,
+adapts, translates, rewrites, or is otherwise built upon the Source Code
+of the Software, in whole or in part.
+
+Whether a work is a Derivative Work depends on what the work does with
+the Source Code files of the Software — whether it copies, edits, or
+rewrites them. It does not depend on how similar the result looks, how
+the result behaves, or how close the visual output is to the original.
+
+1.7 "Publish" and "Distribute" mean any release, redistribution,
+reposting, or provision of copies of the Software or a Derivative Work to
+any third party, including by download package, executable, container
+image, or physical media.
+
+Operating the Software or a Derivative Work as a network service, or
+permitting third parties to use its functionality over a network, is not
+Publishing or Distributing. A service that provides copies of the
+Software or a Derivative Work to third parties for download does provide
+copies and is Distributing.
+
+Private use, internal modification, and internal deployment that does not
+provide copies to third parties are not Publishing or Distributing.
+
+========================================================================
+
+2. GRANT OF RIGHTS
+
+Subject to the terms of this License, each Licensor grants You a
+worldwide, royalty-free, non-exclusive license to:
+
+  (a) use, run, and study the Software for any purpose, including
+      commercial purposes;
+  (b) copy and Distribute the Software, in Source Code or executable
+      form, in accordance with Section 3;
+  (c) modify the Software and create Derivative Works, and Publish and
+      Distribute those Derivative Works in accordance with Section 4.
+
+These rights are granted free of charge and are not conditioned on the
+payment of any fee, royalty, or other consideration.
+
+========================================================================
+
+3. REDISTRIBUTION OF UNMODIFIED COPIES
+
+You may Distribute unmodified copies of the Software for any purpose,
+including commercial purposes, provided that You retain, in or with
+every copy You Distribute, all of the following:
+
+  (a) the complete copyright notice identifying the original author or
+      authors, exactly as it appears in the Software, including every
+      name, pen name, or alias stated in that notice. Crediting only some
+      of the names in the notice does not satisfy this condition;
+  (b) the complete text of this License;
+  (c) the original source location identified by the Licensor, if the
+      Licensor has identified one in the copyright notice or in the
+      documentation accompanying the Software;
+  (d) no statement, mark, or omission that misrepresents the origin,
+      authorship, copyright ownership, or licensing status of the
+      Software.
+
+You are not required to make Source Code separately available when You
+Distribute an unmodified copy under this Section.
+
+========================================================================
+
+4. COPYLEFT OBLIGATIONS FOR DERIVATIVE WORKS
+
+If You create a Derivative Work and Publish or Distribute it, You must
+satisfy all of the following:
+
+  (a) License the Derivative Work in its entirety under this License.
+      You may not license it under a proprietary, permissive, or other
+      incompatible license, and You may not impose any additional
+      condition on it;
+  (b) Make the complete Source Code of the Derivative Work available to
+      every recipient, under the terms of this License, by a means that
+      is reasonable for the medium of distribution and that permits the
+      recipient to modify and rebuild the work;
+  (c) Retain all copyright notices, the original source location
+      identified by the Licensor (if one is identified), and the
+      complete text of this License;
+  (d) Clearly and prominently state that the work has been modified from
+      the original and identify the principal changes You made. You may
+      satisfy this requirement by a notice in the Source Code, the
+      documentation, or the distribution package.
+
+4.1 Private modification without release
+If You modify the Software but do not Publish or Distribute the
+Derivative Work, no obligation under Section 4 applies.
+
+4.2 No reduction below this License
+You may combine the Software with other software, including software
+under other licenses, provided that the resulting Derivative Work still
+satisfies every condition of this Section 4. This License does not grant
+You permission to take the Software private.
+
+========================================================================
+
+5. WORKS THAT ARE NOT DERIVATIVE WORKS
+
+5.1 In general
+The following are not Derivative Works under this License, and no
+obligation under Section 4 applies to them:
+
+  (a) configuration files, settings, presets, themes, or external
+      parameters that do not modify the Source Code of the Software;
+  (b) separate programs, plugins, modules, or services that communicate
+      with the Software through a published interface or a separate
+      process, and that do not incorporate, copy, modify, or merge the
+      Source Code of the Software;
+  (c) a collection that includes the Software, or a modified copy of it,
+      together with one or more other independent works, as further
+      defined in Section 5.2.
+
+5.2 Separately stored copies inside a collection
+A collection qualifies under Section 5.1(c) whenever the files of the
+Software remain a separate and identifiable component of the collection,
+whether those files are unmodified or modified.
+
+"Separate and identifiable" means the files of the Software stay in their
+own files and directories, and are not merged into, intermixed with, or
+rewritten as part of the source code of another work.
+
+5.2.1 Unmodified copy
+If the collection includes an unmodified copy of the Software, the
+collection is not a Derivative Work. Section 3 applies to that copy.
+
+5.2.2 Modified copy
+If the collection includes a modified copy of the Software as a separate
+and identifiable component, the collection is not a Derivative Work. The
+modified copy itself is a Derivative Work, and Section 4 applies to that
+copy.
+
+5.2.3 Merged into another work
+If the Source Code of the Software, modified or unmodified, is merged
+into, intermixed with, or rewritten as part of the source code of another
+work, that other work is a Derivative Work, and Section 4 applies to it
+in its entirety. Other independent works distributed together with it
+remain governed by Section 5.1(c) and are not affected.
+
+Editing configuration files, presets, or settings of the Software inside a
+collection does not by itself make the copy a modified copy for the
+purposes of this Section 5.
+
+The attribution and notice obligations of Section 3 apply to every
+distribution of the Software or a Derivative Work, whether or not it is
+part of a collection. Failing to satisfy Section 3 is a breach of this
+License that terminates rights under Section 8; it does not change the
+analysis in this Section 5 and does not by itself make a collection a
+Derivative Work.
+
+5.3 Basis of the test
+The test in this Section 5 does not depend on any judgment about whether
+the collection forms a single program, and does not depend on how the
+result looks or behaves. It depends only on the facts stated in Section
+5.2: which files exist, whether they were changed, and where they sit.
+
+========================================================================
+
+6. PATENT LICENSE
+
+Each Licensor grants You a non-exclusive, worldwide, royalty-free
+license under its patent claims, to the extent necessary to exercise the
+rights granted in Section 2, for the version of the Software that
+Licensor has licensed under this License.
+
+If You initiate patent litigation against any party, alleging that the
+Software or a Derivative Work directly or indirectly infringes a patent,
+then the patent licenses granted to You under this License for that
+Software terminate as of the date the litigation is filed.
+
+========================================================================
+
+7. NO ADDITIONAL RESTRICTIONS
+
+You may not impose any contractual or technical condition on any
+recipient that conflicts with the terms of this License, and You may not
+require any recipient to accept additional terms, confidentiality
+obligations, or restrictions on reverse engineering as a condition of
+receiving the Software or a Derivative Work.
+
+========================================================================
+
+8. TERMINATION AND REINSTATEMENT
+
+8.1 Automatic termination
+Your rights under this License terminate immediately and automatically
+if You fail to comply with any term of this License, including any
+obligation in Section 3 or Section 4. No warning is required for
+termination to take effect.
+
+8.2 Cure and reinstatement
+If You fully cure the violation within seven (7) days after You receive
+written notice of it from the Licensor, then Your rights from that Licensor
+are reinstated permanently.
+
+Cure means that You fully remedy every element of the violation,
+including restoring any attribution, source location, or license text
+that was removed, and bringing every Derivative Work You have Published
+into compliance.
+
+A cure under this Section does not prevent termination for a later
+violation.
+
+8.3 Permanent termination and restoration by written permission
+If You do not cure the violation within the period in Section 8.2, the
+termination is permanent, and the following apply:
+
+  (a) You are no longer authorized to copy, use, modify, Distribute,
+      Publish, host, or make available the Software or any Derivative
+      Work, and any further use or distribution constitutes copyright
+      infringement;
+  (b) You are not eligible to receive new rights to the Software under
+      this License;
+  (c) Rights may be restored only by the explicit written permission of
+      the Licensor whose rights were terminated, and only for the work,
+      version, scope, and period that Licensor specifies in writing. A
+      Licensor is under no obligation to grant such permission.
+
+8.4 Notice
+Notice under Section 8.2 may be given by any reasonable written means,
+including electronic mail to any address You publish for contact, or
+through the contact channel designated by the platform that hosts Your
+distribution. Notice is deemed received three (3) business days after
+the date it is sent, or on the date it is actually received, whichever is
+earlier.
+
+8.5 Downstream recipients
+Termination of Your rights does not, by itself, terminate the rights of a
+recipient that obtained the Software or a Derivative Work from You before
+Your termination, so long as that recipient remains in full compliance
+with this License and does not obtain the work from You after Your
+termination.
+
+========================================================================
+
+9. EFFECT ON DOWNSTREAM RECIPIENTS
+
+Every recipient receives the rights granted by this License directly
+from the Licensor, without the need to accept any additional terms.
+Rights are conveyed automatically with the work and are not conditioned
+on any registration, notice, or payment. Section 8.5 governs the effect
+of termination on recipients that obtained the work before termination.
+
+========================================================================
+
+10. REUSABILITY AND GOVERNANCE
+
+10.1 Reusability
+The operative provisions of this License identify no specific person,
+entity, or project. Any copyright holder may apply this License to its
+own work by including the Application Notice in the Appendix, without
+changing any term of this License and without any different result for a
+different licensor.
+
+Applying this License does not make an adopter a party to any other work
+licensed under it, and does not grant any right in any other work.
+
+10.2 Official text
+The authoritative text of this License is published at one fixed
+location, the same for every work that uses this License:
+
+    https://raw.githubusercontent.com/SuiYe-18/SCPL/main/LICENSE
+
+A copy of this License found anywhere else should be checked against that
+location before it is relied on. The Application Notice of any work using
+this License must point to that same fixed location, and not to a
+per-work copy.
+
+10.3 Version lock
+This License is version-locked. A work licensed under version 1.0 is
+licensed under version 1.0 only. No later, earlier, or modified version
+of this text applies to that work, and no party may apply one to it.
+
+10.4 Short identifier
+The short identifier of this License is `SCPL-1.0`. This License is not
+listed on the SPDX License List, so in SPDX license expressions, package
+manifests, and SBOMs it must be referenced as `LicenseRef-SCPL-1.0`.
+
+10.5 No discretionary authority
+No party holds discretionary authority over the rights granted by this
+License. Publishing a new version of this text does not alter the terms of
+any version already applied to a work, does not apply a new version to a
+work, and does not permit any party to withdraw rights already granted
+under a version that has been applied.
+
+========================================================================
+
+11. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+
+THE SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT
+LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT,
+MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. EACH LICENSOR
+DISCLAIMS ANY LIABILITY FOR DAMAGES, INCLUDING ANY DIRECT, INDIRECT,
+SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES OF ANY CHARACTER ARISING
+AS A RESULT OF THIS LICENSE OR OUT OF THE USE OR INABILITY TO USE THE
+SOFTWARE, WHETHER BASED IN CONTRACT, TORT, OR OTHERWISE, EVEN IF THE
+LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+You are solely responsible for determining the appropriateness of using
+or redistributing the Software and assume any risks associated with the
+exercise of permissions granted by this License.
+
+========================================================================
+
+12. SEVERABILITY AND INTERPRETATION
+
+If any provision of this License is held unenforceable, that provision
+will be reformed only to the extent necessary to make it enforceable,
+and the remaining provisions will remain in full force. No failure or
+delay by a Licensor in enforcing any provision waives that provision.
+Section headings are for reference only and have no substantive effect.
+
+========================================================================
+
+META: MAINTAINER AND CONTACT
+
+This block is informational only. It is not an operative provision of this
+License, imposes no condition, grants no right, and confers no discretion
+over any right granted by this License.
+
+    Maintainer of this License text: SuiYe_TR
+    The same person also uses these handles: SuiYe-18 (GitHub),
+    Suiye_ (in-game), Suiye, HuiYi (China server)
+    Contact for interpretation questions: SuiYe_Zhyan@outlook.com
+    Canonical location of this License: https://raw.githubusercontent.com/SuiYe-18/SCPL/main/LICENSE
+
+An adopter of this License may keep this block as it is, or replace the
+maintainer and contact lines with its own, without changing any operative
+term of this License.
+
+========================================================================
+
+APPENDIX: APPLICATION NOTICE
+
+To apply this License to a work, include the following notice in the
+work's Source Code files or in documentation distributed with the work,
+replacing the bracketed text with your own information. No other change
+to this document is required.
+
+    Copyright (c) [year] [copyright holder]
+    This work is licensed under the SCPL - Shared Copyleft Public
+    License, version 1.0. The complete license text is included in the
+    LICENSE file distributed with this work.
+    Original source: [source location]
+    License text: https://raw.githubusercontent.com/SuiYe-18/SCPL/main/LICENSE
+
+First application of this License:
+
+    Copyright (c) 2026 SuiYe_TR
+    This work is licensed under the SCPL - Shared Copyleft Public
+    License, version 1.0. The complete license text is included in the
+    LICENSE file distributed with this work.
+    Original source: [source location]
+    License text: https://raw.githubusercontent.com/SuiYe-18/SCPL/main/LICENSE
+
+========================================================================
+
+End of SCPL v1.0
